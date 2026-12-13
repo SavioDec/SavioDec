@@ -1,6 +1,6 @@
 <!-- Toothless was here. If you are reading the source, you found the first egg. -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Sávio%20Mariguela%20Decaro&fontSize=50&fontColor=C0CAF5&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Engineer%20%7C%20Aspiring%20Mobile%20Developer&descAlignY=58&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Sávio%20Mariguela%20Decaro&fontSize=50&fontColor=C0CAF5&animation=fadeIn&fontAlignY=36&desc=Android%20Developer%20%C2%B7%20Kotlin%20%C2%B7%20Jetpack%20Compose&descAlignY=58&descSize=20" width="100%" />
 
   <p align="center">
     <img src="https://img.shields.io/badge/Kotlin-1A1B26?style=flat-square&logo=kotlin&logoColor=7AA2F7" />
@@ -87,18 +87,19 @@
 
 | Project | Highlights | Stack |
 | :--- | :--- | :--- |
-| **[Remember_it](https://github.com/SavioDec/Remember_it)** | Notes app inspired by Apple Notes, with reminders, addresses and swipe-to-delete | `Kotlin` `Android` |
-| **[Keep-It-Up](https://github.com/SavioDec/Keep-It-Up)** | Reading tracker with dynamic lists, detail screens and Material Design 3 | `Kotlin` `Android` |
+| **[tripexpenses](https://github.com/SavioDec/tripexpenses)** | Travel expense tracker with live exchange rates and per-date conversion to your home currency, in a layered domain / data / ui architecture | `Kotlin` `Compose` `Navigation 3` `Retrofit` `StateFlow` |
+| **[FeedSocialMedia](https://github.com/SavioDec/FeedSocialMedia)** | Social feed with posts, post details and comments from a REST API, plus a login screen with validation | `Kotlin` `Compose` `Retrofit` `ViewModel` |
+| **[Remember_it](https://github.com/SavioDec/Remember_it)** | Notes app inspired by Apple Notes, with reminders, addresses and swipe-to-delete | `Kotlin` `Android Views` |
 | **[mouse_follower_banguela_MacOs](https://github.com/SavioDec/mouse_follower_banguela_MacOs)** | Desktop pet that follows the mouse cursor on macOS | `Swift` `macOS` |
 | **[SitePortfolio](https://github.com/SavioDec/SitePortfolio)** | Professional engineer portfolio | `Next.js` `TS` |
 
 </div>
 
 <div align="center">
+  <a href="https://github.com/SavioDec/tripexpenses"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SavioDec&repo=tripexpenses&theme=tokyonight&hide_border=true" width="49%" /></a>
+  <a href="https://github.com/SavioDec/FeedSocialMedia"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SavioDec&repo=FeedSocialMedia&theme=tokyonight&hide_border=true" width="49%" /></a>
   <a href="https://github.com/SavioDec/Remember_it"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SavioDec&repo=Remember_it&theme=tokyonight&hide_border=true" width="49%" /></a>
-  <a href="https://github.com/SavioDec/Keep-It-Up"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SavioDec&repo=Keep-It-Up&theme=tokyonight&hide_border=true" width="49%" /></a>
   <a href="https://github.com/SavioDec/mouse_follower_banguela_MacOs"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SavioDec&repo=mouse_follower_banguela_MacOs&theme=tokyonight&hide_border=true" width="49%" /></a>
-  <a href="https://github.com/SavioDec/SitePortfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SavioDec&repo=SitePortfolio&theme=tokyonight&hide_border=true" width="49%" /></a>
 </div>
 
 ---
@@ -160,7 +161,7 @@
 ### Let's Connect
 
 <div align="center">
-  <p>Open to collaborations, internships and interesting projects — let's build something great together.</p>
+  <p>Open to remote Android roles and freelance projects — let's build something great together.</p>
   <a href="https://linkedin.com/in/savio-mariguela-decaro-1a06b1279"><img src="https://img.shields.io/badge/Talk%20to%20me-LinkedIn-7AA2F7?style=for-the-badge&logo=linkedin&logoColor=1A1B26" /></a>
   <a href="https://saviodecaro.dev"><img src="https://img.shields.io/badge/Visit-Portfolio-7AA2F7?style=for-the-badge&logo=firefox-browser&logoColor=1A1B26" /></a>
 </div>
